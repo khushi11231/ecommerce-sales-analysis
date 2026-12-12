@@ -1,0 +1,61 @@
+product_id,product_name,category_id,price,cost,stock_quantity
+1,Wireless Earbuds,1,1499,950,48
+2,Bluetooth Speaker,1,2199,1450,26
+3,Smart Watch,1,2999,2050,90
+4,Power Bank 20000mAh,1,1299,800,82
+5,Wireless Mouse,1,799,450,77
+6,Mechanical Keyboard,1,2499,1700,55
+7,USB-C Hub,1,1599,1050,46
+8,Laptop Stand,1,1299,780,42
+9,Webcam Full HD,1,2299,1500,128
+10,Neckband Earphones,1,999,600,28
+11,Portable SSD 500GB,1,4499,3200,27
+12,Smartphone Tripod,1,899,520,43
+13,Cotton T-Shirt,2,599,320,75
+14,Slim Fit Jeans,2,1499,850,79
+15,Casual Shirt,2,999,560,149
+16,Running Shoes,2,2499,1550,26
+17,Sneakers,2,2199,1400,70
+18,Hoodie,2,1299,760,127
+19,Kurta,2,1099,620,76
+20,Women Handbag,2,1599,900,134
+21,Wallet,2,699,360,91
+22,Sunglasses,2,899,480,21
+23,Sports Cap,2,499,250,60
+24,Denim Jacket,2,1999,1150,128
+25,Non-Stick Fry Pan,3,1299,760,107
+26,Electric Kettle,3,1599,950,91
+27,Mixer Grinder,3,3299,2250,59
+28,Storage Container Set,3,799,420,75
+29,Bedsheet Set,3,1199,650,106
+30,Table Lamp,3,899,480,46
+31,Water Bottle,3,699,350,43
+32,Coffee Mug Set,3,599,300,117
+33,Chopping Board,3,499,240,44
+34,Air Fryer,3,4999,3500,111
+35,Vacuum Cleaner,3,6999,5000,108
+36,Lunch Box,3,899,470,87
+37,Face Wash,4,399,210,31
+38,Moisturizer,4,599,320,137
+39,Sunscreen SPF 50,4,699,390,51
+40,Lip Balm,4,249,120,116
+41,Shampoo,4,499,270,40
+42,Hair Serum,4,549,300,95
+43,Body Lotion,4,449,240,112
+44,Face Serum,4,799,430,69
+45,Compact Powder,4,599,320,37
+46,Makeup Brush Set,4,899,500,31
+47,Perfume,4,1299,760,78
+48,Hair Dryer,4,1799,1050,94
+49,Yoga Mat,5,899,500,40
+50,Dumbbell Set,5,1999,1250,79
+51,Resistance Bands,5,699,350,45
+52,Skipping Rope,5,399,180,117
+53,Cricket Bat,5,2499,1600,91
+54,Football,5,899,500,136
+55,Badminton Racket,5,1499,900,113
+56,Gym Gloves,5,599,300,61
+57,Water Bottle Sports,5,699,350,114
+58,Tennis Balls Pack,5,499,250,110
+59,Cycling Helmet,5,1799,1050,73
+60,Fitness Tracker Band,5,1999,1350,88
