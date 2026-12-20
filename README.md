@@ -17,6 +17,8 @@ End-to-end analysis of 18 months of e-commerce data (Jan 2025 to Jun 2026): data
 ## Dataset
 7 tables: categories (5), customers (500), products (60), orders (1,500), order_items (2,428), payments (1,500), reviews (1,000).
 
+Data source: sample dataset created for practice.
+
 ![Entity relationship diagram](Documentation/ecommerce_erd.png)
 
 Schema details: [database_schema.md](Documentation/database_schema.md)
