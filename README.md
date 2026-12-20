@@ -11,7 +11,7 @@ End-to-end analysis of 18 months of e-commerce data (Jan 2025 to Jun 2026): data
 2. Which categories and products generate the most revenue and profit?
 3. Which states and cities generate the most revenue?
 4. How satisfied are customers, and which products are rated lowest?
-5. What share of orders is cancelled or returned, and how much revenue is lost?
+5. What share of orders is cancelled or returned, and how much value is refunded or fails at payment?
 6. Which payment methods do customers prefer, and which fail most?
 
 ## Dataset
@@ -100,9 +100,9 @@ Power BI file: [ecommerce_analysis.pbix](Dashboard/ecommerce_analysis.pbix)
 2. Bundle and promote high-margin categories.
 3. Check quality and supplier for the Vacuum Cleaner.
 4. Review Home & Kitchen quality and delivery.
-5. Improve the UPI checkout flow and add payment retry for cards.
-6. Restock products that sell about 2x their current stock.
-
+5. Find out why UPI orders are cancelled or returned more, and add payment retry for cards.
+6. Track monthly sales to plan stock for peak months.
+   
 ## Challenges and what I learned
 - **Wrong totals from a Power Query step.** My Orders table had only 370 rows instead of 1,500 because a Remove Duplicates step used `customer_id` instead of `order_id`. I found it by checking the dashboard totals against the source data. Lesson: reconcile numbers with the raw files, and remove duplicates only on the primary key.
 - **Duplicate and reversed relationships** caused flat charts and blank months. I rebuilt the model with exactly one path between every pair of tables.
