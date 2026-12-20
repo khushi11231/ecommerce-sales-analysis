@@ -18,9 +18,10 @@ USE ecommerce_analytics;
   FROM products;
   
   -- 4. Total revenue
-  SELECT SUM(quantity * unit_price) 
-  AS total_revenue
-  FROM order_items;
+ SELECT SUM(oi.quantity * oi.unit_price) AS total_revenue
+FROM order_items oi
+JOIN payments p ON oi.order_id = p.order_id
+WHERE p.payment_status = 'Paid';
   
   -- 5. Average order value
   SELECT AVG(order_total) AS average_order_value
